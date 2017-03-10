@@ -1,3 +1,3 @@
-###[目录](https://github.com/GISHUB2017/DesignPattern/wiki) > [工厂模式](https://github.com/GISHUB2017/DesignPattern/wiki/%E5%B7%A5%E5%8E%82%E6%A8%A1%E5%BC%8F)
+###[目录](Home) > [工厂模式](FactoryPattern)
 
 #工厂模式
