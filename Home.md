@@ -1,2 +1,1 @@
-Welcome to the DesignPattern wiki!
-工厂模式
+设计模式  
